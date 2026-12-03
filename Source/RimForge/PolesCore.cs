@@ -39,7 +39,7 @@ namespace RimForge
             HarmonyInstance = new Harmony("co.uk.epicguru.rimforgepoles");
             try
             {
-                HarmonyInstance.PatchAll();
+                HarmonyInstance.PatchAll(typeof(PolesCore).Assembly);
             }
             catch (Exception e)
             {
